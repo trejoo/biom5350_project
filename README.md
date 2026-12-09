@@ -17,5 +17,16 @@ assessed mRNA expression across immune cell and lymph stromal cell
 populations, and the other from Ardouin et al, who used a microarray to 
 assess dendritic cell maturity in the spleen.
 
+This repository is intentionally small. It contains the README and the
+Jupyter Notebook. The Jupyter Notebook was intended to by run from either
+~/P00_Final_Project or ~/P00_Final_Project/biom5350_project in the BIOM
+5350 CoCalc environment. The data is stored in ~/P00_Final_Project_Data,
+in the same CoCalc environment. If, however, the data is lost or becomes
+inaccessible, please follow the instructions in otrejo_final_project.ipynb
+to redownload them.
 
+Executing the notebook should be done in order. The cells are labeled for
+user convenience. Required libraries are as follows: limma, edgeR, and 
+ggplot2. It won't generate any output files, but will provide plots at the
+very end below section 6.
 

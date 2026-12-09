@@ -33,7 +33,9 @@ very end below section 6.
 Artificial Intelligence was not used for project ideation or programming, 
 but I did run my logic and code by it prior to submission to ensure that 
 I had not made any egregious error in my logic, and that I would be able 
-to defend my decisions.
+to defend my decisions. Since I did not use it at the initial stages, I 
+did not produce a plan with it. It was not involved in design, just at the
+end once I wanted feedback.
 
 Here is the link to the ChatGPT conversation I used to assess the project
 at the end: https://chatgpt.com/share/6b19cb7a-cd3c-83ea-90ea-2e9b26b8e0ff

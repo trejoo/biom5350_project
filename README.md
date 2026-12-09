@@ -30,3 +30,10 @@ user convenience. Required libraries are as follows: limma, edgeR, and
 ggplot2. It won't generate any output files, but will provide plots at the
 very end below section 6.
 
+Artificial Intelligence was not used for project ideation or programming, 
+but I did run my logic and code by it prior to submission to ensure that 
+I had not made any egregious error in my logic, and that I would be able 
+to defend my decisions.
+
+Here is the link to the ChatGPT conversation I used to assess the project
+at the end: https://chatgpt.com/share/6b19cb7a-cd3c-83ea-90ea-2e9b26b8e0ff
